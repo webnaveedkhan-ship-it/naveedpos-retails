@@ -269,6 +269,8 @@ const StoreLayout = () => {
       label: 'Suppliers Khata',
       icon: Store,
       iconColor: 'text-teal-500 dark:text-teal-400',
+      badge: !isTrial && !['premium', 'supermart_enterprise', 'yearly'].includes(String(tenantPlan || user?.tenantPlan || user?.plan || '').toLowerCase()) && !isMasterAdmin ? '5.8K' : null,
+      badgeColor: 'bg-purple-600 text-white font-black',
     },
     {
       to: '/sales',
@@ -357,26 +359,26 @@ const StoreLayout = () => {
       {/* ------------------------------------------------------------- */}
       <header className="sticky top-0 z-40 w-full backdrop-blur-md bg-white/95 dark:bg-slate-950/95 border-b border-slate-200 dark:border-slate-800 px-2.5 sm:px-4 py-2 flex items-center justify-between gap-2 shadow-2xs select-none">
         {/* Left: Sidebar Toggle Icon Button + Brand Logo + Title + Status Pill */}
-        <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 lg:flex-initial">
+        <div className="flex items-center gap-1.5 sm:gap-3 min-w-0 flex-1 lg:flex-initial">
           {/* THE PROMINENT SIDEBAR ICON IN THE TOP BAR */}
           <button
             type="button"
             onClick={handleToggleSidebar}
             aria-label="Toggle Navigation Sidebar (Ctrl+B)"
             title="Toggle Sidebar (Ctrl+B)"
-            className="min-h-[40px] min-w-[40px] sm:min-h-[44px] sm:min-w-[44px] flex items-center justify-center p-2 sm:p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 active:scale-95 transition-all text-slate-800 dark:text-white border border-slate-200 dark:border-slate-700/80 shadow-xs focus:outline-none focus:ring-2 focus:ring-emerald-500 flex-shrink-0"
+            className="min-h-[38px] min-w-[38px] sm:min-h-[44px] sm:min-w-[44px] flex items-center justify-center p-1.5 sm:p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 active:scale-95 transition-all text-slate-800 dark:text-white border border-slate-200 dark:border-slate-700/80 shadow-xs focus:outline-none focus:ring-2 focus:ring-emerald-500 flex-shrink-0"
           >
-            <Menu className="w-5 h-5" />
+            <Menu className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
           </button>
 
           {/* Store Brand / Logo */}
-          <Link to="/dashboard" className="flex items-center gap-2 group min-w-0">
-            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform flex-shrink-0">
+          <Link to="/dashboard" className="flex items-center gap-1.5 sm:gap-2 group min-w-0 flex-1">
+            <div className="hidden sm:flex w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-500 items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform flex-shrink-0">
               <Store className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
             </div>
-            <div className="min-w-0">
-              <div className="flex items-center gap-1.5">
-                <span className="text-sm sm:text-base font-black tracking-tight text-slate-900 dark:text-white leading-tight block truncate max-w-[140px] sm:max-w-[200px]">
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center gap-1.5 min-w-0">
+                <span className="text-xs sm:text-base font-black tracking-tight text-slate-900 dark:text-white leading-tight block truncate max-w-[100px] sm:max-w-[200px]">
                   {tenantName || user?.tenantName || user?.storeName || 'My Store'}
                 </span>
                 {isTrial ? (
@@ -499,7 +501,7 @@ const StoreLayout = () => {
         </div>
 
         {/* Right Actions: Trial Countdown Badge + Super Admin Button + Theme Toggle + User Menu */}
-        <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+        <div className="flex items-center gap-1 sm:gap-2 flex-shrink-0">
           {/* Prominent Open Super Admin Console Switcher for Master Admin */}
           {isMasterAdmin && (
             <Link

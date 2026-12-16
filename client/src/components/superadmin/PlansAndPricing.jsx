@@ -160,7 +160,7 @@ export const initialIndustryPlans = {
       maxProducts: 99999,
       dailyBills: 99999,
       maxUsers: 999,
-      description: 'Premium Plan — All Standard features + Unlimited SKUs, Multi-Lane Cash & Carry terminals, Supplier GRN & Cloud JSON Backup.',
+      description: 'Premium Plan — All Standard features + Unlimited SKUs, Multi-Lane Cash & Carry terminals, Suppliers Khata, Wholesale Bills, GRN & Cloud JSON Backup.',
       color: 'from-emerald-600/20 to-blue-500/20 border-emerald-600/40 text-emerald-400',
       buttonColor: 'bg-emerald-600 hover:bg-emerald-500 text-white',
     },

@@ -16,6 +16,7 @@ const SUBSCRIPTION_PLANS = {
       allowBackupExport: true,
       allowCsvExport: true,
       allowSupplierGrn: true,
+      allowSuppliersKhata: true,
       allowMultiCounter: true,
     },
     features: [
@@ -25,7 +26,7 @@ const SUBSCRIPTION_PLANS = {
       'WhatsApp Digital Receipts & Direct Wa.me Link',
       'Printable Barcode Sticker Generator & Loose KG/Gram Scales',
       'Multi-Lane Cash & Carry Terminals & Staff RBAC',
-      'Supplier Ledger, Goods Received Notes (GRN) & Cloud JSON Backup',
+      'Full Suppliers Khata, Wholesale Bills, GRN & Cloud JSON Backup',
     ],
   },
   basic: {
@@ -44,6 +45,7 @@ const SUBSCRIPTION_PLANS = {
       allowBackupExport: false,
       allowCsvExport: true,
       allowSupplierGrn: false,
+      allowSuppliersKhata: false,
       allowMultiCounter: false,
     },
     features: [
@@ -72,6 +74,7 @@ const SUBSCRIPTION_PLANS = {
       allowBackupExport: false,
       allowCsvExport: true,
       allowSupplierGrn: false,
+      allowSuppliersKhata: false,
       allowMultiCounter: false,
     },
     features: [
@@ -100,6 +103,7 @@ const SUBSCRIPTION_PLANS = {
       allowBackupExport: true,
       allowCsvExport: true,
       allowSupplierGrn: true,
+      allowSuppliersKhata: true,
       allowMultiCounter: true,
     },
     features: [
@@ -107,7 +111,7 @@ const SUBSCRIPTION_PLANS = {
       'Unlimited Customer Khata Accounts',
       'All Standard Plan Features Included (incl. WhatsApp Receipts)',
       'Multi-Lane High-Speed Cashier Counters & Staff RBAC',
-      'Full Supplier Ledger & Goods Received Notes (GRN)',
+      'Full Suppliers Khata, Wholesale Bills & GRN',
       'One-Click Full Shop Cloud JSON Backup & Data Export',
       'Priority 24/7 Phone & WhatsApp Support',
     ],
@@ -136,6 +140,7 @@ const MODULE_PLANS = {
         allowBackupExport: false,
         allowCsvExport: true,
         allowSupplierGrn: false,
+        allowSuppliersKhata: false,
         allowMultiCounter: false,
       },
       features: [
@@ -166,6 +171,7 @@ const MODULE_PLANS = {
         allowBackupExport: true,
         allowCsvExport: true,
         allowSupplierGrn: true,
+        allowSuppliersKhata: true,
         allowMultiCounter: true,
       },
       features: [
@@ -174,7 +180,7 @@ const MODULE_PLANS = {
         { text: 'Multi-Lane High-Speed Barcode Cashier Terminals', included: true },
         { text: 'Advanced Expiry Management with Supplier Return Logs', included: true },
         { text: 'Pallet / Wholesale Tiered Price Multipliers', included: true },
-        { text: 'Full Supplier Ledger & Goods Received Notes (GRN)', included: true },
+        { text: 'Full Suppliers Khata, Wholesale Bills & GRN', included: true },
         { text: 'Full Shop Cloud JSON Backup & VIP 24/7 Support', included: true },
       ],
     },

@@ -835,7 +835,7 @@ const LandingDashboardPage = () => {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>Full Supplier Ledger &amp; Goods Received Notes (GRN)</span>
+                  <span>Full Suppliers Khata, Wholesale Bills &amp; GRN</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-500 flex-shrink-0" />
