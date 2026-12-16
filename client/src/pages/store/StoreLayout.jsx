@@ -357,7 +357,7 @@ const StoreLayout = () => {
       {/* ------------------------------------------------------------- */}
       {/* 1. UNIVERSAL TOP BAR (Desktop + Tablet + Mobile)              */}
       {/* ------------------------------------------------------------- */}
-      <header className="sticky top-0 z-40 w-full backdrop-blur-md bg-white/95 dark:bg-slate-950/95 border-b border-slate-200 dark:border-slate-800 px-2.5 sm:px-4 py-2 flex items-center justify-between gap-2 shadow-2xs select-none">
+      <header className="sticky top-0 z-40 w-full max-w-full overflow-x-hidden backdrop-blur-md bg-white/95 dark:bg-slate-950/95 border-b border-slate-200 dark:border-slate-800 px-2.5 sm:px-4 py-2 flex flex-wrap md:flex-nowrap items-center justify-between gap-1.5 sm:gap-2 shadow-2xs select-none">
         {/* Left: Sidebar Toggle Icon Button + Brand Logo + Title + Status Pill */}
         <div className="flex items-center gap-1.5 sm:gap-3 min-w-0 flex-1 lg:flex-initial">
           {/* THE PROMINENT SIDEBAR ICON IN THE TOP BAR */}
@@ -407,11 +407,11 @@ const StoreLayout = () => {
         </div>
 
         {/* Center: Quick Search & Instant Shortcuts in the Software Header */}
-        <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0 min-w-0">
           {/* Quick Shoe / Article Search Input */}
           <form
             onSubmit={handleHeaderSearch}
-            className="hidden xl:flex items-center relative w-44 lg:w-56"
+            className="hidden 2xl:flex items-center relative w-48"
           >
             <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 pointer-events-none" />
             <input
@@ -476,7 +476,7 @@ const StoreLayout = () => {
                 setTimeout(() => window.dispatchEvent(new CustomEvent('open-add-customer')), 60);
               }
             }}
-            className="hidden md:flex h-9 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/40 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800/80 active:scale-95 transition-all items-center space-x-1.5 whitespace-nowrap"
+            className="hidden xl:flex h-9 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/40 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800/80 active:scale-95 transition-all items-center space-x-1.5 whitespace-nowrap"
             title="Register New Customer in Khata Ledger"
           >
             <BookOpen className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
@@ -487,7 +487,7 @@ const StoreLayout = () => {
           <NavLink
             to="/sales"
             className={({ isActive }) =>
-              `hidden lg:flex h-9 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all items-center space-x-1.5 active:scale-95 whitespace-nowrap ${
+              `hidden xl:flex h-9 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all items-center space-x-1.5 active:scale-95 whitespace-nowrap ${
                 isActive
                   ? 'bg-purple-600 text-white shadow-purple-600/30'
                   : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700'
@@ -510,8 +510,8 @@ const StoreLayout = () => {
               title="Open Super Admin Platform Console"
             >
               <ShieldCheck className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-indigo-200 flex-shrink-0" />
-              <span className="hidden lg:inline">Open Super Admin Console</span>
-              <span className="hidden sm:inline lg:hidden">Super Admin</span>
+              <span className="hidden 2xl:inline">Open Super Admin Console</span>
+              <span className="hidden sm:inline 2xl:hidden">Super Admin</span>
               <span className="sm:hidden">Admin</span>
             </Link>
           )}
@@ -557,10 +557,10 @@ const StoreLayout = () => {
       {/* ------------------------------------------------------------- */}
       {/* 2. BODY LAYOUT: DESKTOP SIDEBAR + MAIN CONTENT                */}
       {/* ------------------------------------------------------------- */}
-      <div className="flex-1 flex overflow-hidden relative">
+      <div className="flex-1 flex min-w-0 w-full overflow-hidden relative">
         {/* DESKTOP SIDEBAR (visible on >= 1024px) */}
         <aside
-          className={`hidden lg:flex flex-col border-r border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md transition-all duration-300 z-30 select-none ${
+          className={`hidden lg:flex flex-col flex-shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md transition-all duration-300 z-30 select-none ${
             isSidebarCollapsed ? 'w-20' : 'w-64'
           }`}
         >

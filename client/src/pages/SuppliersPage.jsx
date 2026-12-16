@@ -1075,7 +1075,7 @@ const SuppliersPage = () => {
     const ledgerTxs = Array.isArray(activeSupplier.transactions) ? activeSupplier.transactions : [];
 
     return (
-      <div className="flex-1 p-3 sm:p-6 overflow-y-auto overflow-x-hidden bg-slate-50 dark:bg-slate-950 space-y-5 max-w-full">
+      <div className="flex-1 w-full min-w-0 max-w-full p-3 sm:p-5 lg:p-6 overflow-y-auto overflow-x-hidden bg-slate-50 dark:bg-slate-950 space-y-4 sm:space-y-5">
         {/* Top Back & Supplier Header */}
         <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xs space-y-4">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
@@ -1271,7 +1271,7 @@ const SuppliersPage = () => {
               </div>
 
               {/* Desktop Table (md+) */}
-              <div className="hidden md:block overflow-x-auto">
+              <div className="hidden md:block w-full overflow-x-auto">
                 <table className="w-full text-left text-xs">
                   <thead className="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-800 text-[11px] uppercase tracking-wider text-slate-500 font-bold">
                     <tr>
@@ -1428,7 +1428,7 @@ const SuppliersPage = () => {
         </div>
 
         {/* Desktop Table (md+) */}
-        <div className="hidden md:block overflow-x-auto">
+        <div className="hidden md:block w-full overflow-x-auto">
           <table className="w-full text-left text-xs">
             <thead className="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-800 text-[11px] uppercase tracking-wider text-slate-500 font-bold">
               <tr>
@@ -1544,16 +1544,16 @@ const SuppliersPage = () => {
   }
 
   return (
-    <div className="flex-1 p-3 sm:p-6 overflow-y-auto overflow-x-hidden bg-slate-50 dark:bg-slate-950 space-y-4 sm:space-y-5 max-w-full">
-      {/* Page Header (Customer Khata Parity + 320px Mobile Clean) */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+    <div className="flex-1 w-full min-w-0 max-w-full p-3 sm:p-5 lg:p-6 overflow-y-auto overflow-x-hidden bg-slate-50 dark:bg-slate-950 space-y-4 sm:space-y-5">
+      {/* Page Header (Customer Khata Parity + 320px-1920px Responsive) */}
+      <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
             <h1 className="text-lg sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
               <BookOpen className="w-5 h-5 sm:w-6 sm:h-6 text-teal-600 flex-shrink-0" />
               <span>Suppliers Khata</span>
             </h1>
-            <span className="px-2 py-0.5 text-[10px] font-bold bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300 rounded-full border border-purple-200 dark:border-purple-800">
+            <span className="px-2 py-0.5 text-[10px] font-bold bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300 rounded-full border border-purple-200 dark:border-purple-800 whitespace-nowrap">
               Premium · Rs. 5,800
             </span>
           </div>
@@ -1562,7 +1562,7 @@ const SuppliersPage = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 w-full sm:w-auto">
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 w-full xl:w-auto flex-shrink-0">
           <button
             type="button"
             onClick={() => openBillModal(null)}
@@ -1593,7 +1593,7 @@ const SuppliersPage = () => {
       </div>
 
       {/* 4 Summary Stat Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-4 w-full min-w-0">
         <StatCard
           title="Total Payable (کل بقایا)"
           value={formatCurrency(totalPayable)}
